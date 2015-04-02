@@ -18,3 +18,6 @@
  * [General Style Guidelines](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#general-style-guidelines)
  * [Sass Guidelines](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#sass-guidelines)
 * [JavaScript](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript)
+ * [File Structure](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#file-structure)
+ * [Indentation](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#indentation)
+ * [Brackets and Formatting](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#brackets-and-formatting)
