@@ -133,3 +133,74 @@ Avoid `@extend`! If you have control over the markup, use classes directly in th
 ## Combo of Reset and Normalize
 
 See [ENLBase](https://github.com/EnlightenAgency/EnlBase)
+
+## Avoid browser specific styles
+
+* Consider how your styles will be interpreted by the browser with the lowest CSS support, and code with that in mind. Try not to create "magic numbers" for 6 different browsers
+ * **Avoid:** `.btn {width: 362px;} .ie8 .btn {width: 360px;}`
+* If absolutely necessary, use `html` classes from conditional comments for old IE versions
+* Only use hacks when all else has failed!
+
+## Browser prefixes
+
+We would prefer to use an autoprefixer - see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools) for more information. If not using an autoprefixer:
+
+* Unprefixed style should always be last in the ruleset
+ * **Why?** As browsers start to support unprefixed styles, last styles defined will override previous styles. If supported, the browser will use the standard, unprefixed version.
+* Check for browser support and current recommendations using the following sites:
+ * [caniuse](http://caniuse.com)
+ * [HTML5 Please](http://html5please.com)
+* Recommended prefixes
+ * `-webkit-` Chrome, Safari, Mobile Safari, Android Browser, other webkit variants
+ * `-moz-` Firefox, Mobile Firefox
+ * `-ms-` Internet Explorer, Mobile IE
+ * Check browser matrix per project and only use prefixes for browsers that may not support the desired styles without them
+
+## Media Queries
+
+If IE8 support is needed, use [respond.js](https://github.com/scottjehl/Respond) for min and max-width.
+
+## General Styling Guidelines
+
+### Only use classes to define styles
+
+Do not use IDs in stylesheets.
+
+### Don't overspecify styles
+
+* **Bad:** `.container .header ul li a`
+* **Good:** `.header a`
+
+*See [Sass: Nesting](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#nesting) for additional information.*
+
+Avoid specifying tag names with classes (wherever possible).
+
+* **Bad:** `ul.nav`
+* **Good:** `.nav`
+
+### Avoid child and sibling selectors (`+`, `~`, `>`)
+
+Use class names instead (wherever possible). 
+
+**Possible Exceptions:** You may need child or sibling selectors for nested navigation or HTML that comes from pre-generated sources.
+
+### Modularize repeated styles
+
+* Only use module-specific names if the style will not be reused elsewhere
+* Use specificity to override specific styles rather than creating a new class when elements already exist in the base/global styles
+ * Don't create new style definitions (`.containerBtn`) that duplicate pre-existing styles (`.btn`)
+ * **Bad:** `.moduleName-header { }`
+ * **Good:** `.moduleName .header { }`
+* Try to keep specificity to two levels. If there is a need to target deeper/nested elements, use the module name and a class for that element, skipping any elements in between to keep specificity to a minimum, e.g. 
+`.moduleName .headerIcon` for:
+```
+<div class="moduleName">
+    <header class="header">
+        <i class="headerIcon">
+```
+* Use small, generic classes
+ * `.btn` might contain `display`, `gradient`, `border`, `border-radius`, `font-size`, `font-style`, `color`
+    * Leave out layout properties from the generic definition such as `width`, `height`, `float`
+    * Add layout properties in a more specific area
+ * If you often have to override the "generic" styles in a sub-container, they are not generic enough
+ * e.g. `.btn-warning` might have a different background color than the "standard" button and its specific layout styles
