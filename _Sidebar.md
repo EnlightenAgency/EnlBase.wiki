@@ -21,3 +21,4 @@
  * [File Structure](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#file-structure)
  * [Indentation](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#indentation)
  * [Brackets and Formatting](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#brackets-and-formatting)
+* [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools)
