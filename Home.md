@@ -1,1 +1,1 @@
-# Front-end Standards
+# Enlighten Front-End Standards
