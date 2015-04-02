@@ -17,3 +17,4 @@
  * [Combo of Reset and Normalize](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#combo-of-reset-and-normalize)
  * [General Style Guidelines](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#general-style-guidelines)
  * [Sass Guidelines](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#sass-guidelines)
+* [JavaScript](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript)
