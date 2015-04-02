@@ -36,3 +36,17 @@ Use when semantically logical.
  * Generic, thematic grouping
  * **Yes**: `<section class="products">`
  * **No**: `<div class="products">`
+* `<header>`, `<footer>`, `<nav>`
+
+*Not limited to the above, see: [W3 HTML5 New Elements](http://www.w3.org/TR/html5-diff/#new-elements)*
+
+## `id`s vs. `class`es
+
+Always use classes.
+
+Only use IDs for the following circumstances:
+* necessary for markup (such as on `input`s to associate labels)
+* to add clarity to the markup if desired
+* for specific JavaScript references
+
+*For more information, see [CSS](https://github.com/EnlightenAgency/EnlBase/wiki/CSS)*
