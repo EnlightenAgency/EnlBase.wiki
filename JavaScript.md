@@ -17,7 +17,7 @@
  * Don't just dump all hand-written coded files at the root
  * Categorize into sub-folders as needed
    * e.g. plugins/, controls/, pages/ etc.
-   * match your code namespacing to your folder structure
+   * Match code namespacing to folder structure
 
 ## Indentation
 Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
