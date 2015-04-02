@@ -130,18 +130,7 @@ Avoid `@extend`! If you have control over the markup, use classes directly in th
 }
 ```
 
-## Combo of Reset and Normalize
-
-See [ENLBase](https://github.com/EnlightenAgency/EnlBase)
-
-## Avoid browser specific styles
-
-* Consider how your styles will be interpreted by the browser with the lowest CSS support, and code with that in mind. Try not to create "magic numbers" for 6 different browsers
- * **Avoid:** `.btn {width: 362px;} .ie8 .btn {width: 360px;}`
-* If absolutely necessary, use `html` classes from conditional comments for old IE versions
-* Only use hacks when all else has failed!
-
-## Browser prefixes
+### Browser prefixes
 
 We would prefer to use an autoprefixer - see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools) for more information. If not using an autoprefixer:
 
@@ -156,11 +145,23 @@ We would prefer to use an autoprefixer - see [Build Tools](https://github.com/En
  * `-ms-` Internet Explorer, Mobile IE
  * Check browser matrix per project and only use prefixes for browsers that may not support the desired styles without them
 
-## Media Queries
+### Media Queries
 
 If IE8 support is needed, use [respond.js](https://github.com/scottjehl/Respond) for min and max-width.
-
 ## General Styling Guidelines
+
+### Combo of Reset and Normalize
+
+See [ENLBase](https://github.com/EnlightenAgency/EnlBase)
+
+## General Style Guidelines
+
+### Avoid browser specific styles
+
+* Consider how your styles will be interpreted by the browser with the lowest CSS support, and code with that in mind. Try not to create "magic numbers" for 6 different browsers
+ * **Avoid:** `.btn {width: 362px;} .ie8 .btn {width: 360px;}`
+* If absolutely necessary, use `html` classes from conditional comments for old IE versions
+* Only use hacks when all else has failed!
 
 ### Only use classes to define styles
 
