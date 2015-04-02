@@ -164,9 +164,9 @@ Do not name variables the name of the font family itself (as that might change).
 
 These come included in most (or all) CSS frameworks, so definitions are only needed if not using a framework. Examples:
 
-* `$small (< 768)`
-* `$medium (768 - 979)`
-* `$large (> 979)`
+* `$small` (< 768)
+* `$medium` (768 - 979)
+* `$large` (> 979)
 
 ##### Numbers
 Use for repeated values. Example:
