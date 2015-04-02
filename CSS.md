@@ -130,7 +130,7 @@ Avoid `@extend`! If you have control over the markup, use classes directly in th
 }
 ```
 
-### Browser prefixes
+## Browser prefixes
 
 We would prefer to use an autoprefixer - see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools) for more information. If not using an autoprefixer:
 
@@ -145,12 +145,12 @@ We would prefer to use an autoprefixer - see [Build Tools](https://github.com/En
  * `-ms-` Internet Explorer, Mobile IE
  * Check browser matrix per project and only use prefixes for browsers that may not support the desired styles without them
 
-### Media Queries
+## Media Queries
 
 If IE8 support is needed, use [respond.js](https://github.com/scottjehl/Respond) for min and max-width.
 ## General Styling Guidelines
 
-### Combo of Reset and Normalize
+## Combo of Reset and Normalize
 
 See [ENLBase](https://github.com/EnlightenAgency/EnlBase)
 
