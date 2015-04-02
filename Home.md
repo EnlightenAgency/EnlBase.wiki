@@ -21,3 +21,11 @@ src
       |-- vendors
       |-- [namespace]
 ```
+
+## Standard Tools
+
+* Git (with SourceTree)
+* Gulp
+* jQuery
+* AngularJS
+* Sublime Text / PhpStorm / Visual Studio
