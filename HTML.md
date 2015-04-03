@@ -29,16 +29,16 @@ Use when semantically logical.
 * `<article>`
  * Self-contained content with the ability to be independently distributable
  * Functionally "standalone"
- * **Yes**: `<article class="blogPost">`
- * **No**: `<div class="blogPost">`
+ * **Avoid**: `<div class="blogPost">`
+ * **Use**: `<article class="blogPost">`
 * `<section>`
  * For building-block sections of the site
  * Generic, thematic grouping
- * **Yes**: `<section class="products">`
- * **No**: `<div class="products">`
+ * **Avoid**: `<div class="products">`
+ * **Use**: `<section class="products">`
 * `<header>`, `<footer>`, `<nav>`
 
-*Not limited to the above, see: [W3 HTML5 New Elements](http://www.w3.org/TR/html5-diff/#new-elements)*
+*Not limited to the above, see: [W3 HTML5 New Elements](http://www.w3.org/TR/html5-diff/#new-elements).*
 
 ## `id`s vs. `class`es
 
@@ -49,4 +49,4 @@ Only use IDs for the following circumstances:
 * to add clarity to the markup if desired
 * for specific JavaScript references
 
-*For more information, see [CSS](https://github.com/EnlightenAgency/EnlBase/wiki/CSS)*
+*For more information, see [CSS](https://github.com/EnlightenAgency/EnlBase/wiki/CSS).*
