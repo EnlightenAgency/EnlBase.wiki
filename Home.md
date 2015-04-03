@@ -24,6 +24,8 @@ src
 
 ## Standard Tools List
 
+These are the standard/preferred front-end tools that we use.
+
 ### Source Control
 * [Git](http://git-scm.com/downloads)
 * (with [SourceTree](http://www.sourcetreeapp.com/))
@@ -31,6 +33,13 @@ src
 ### Build Tools
 * [Node](https://nodejs.org/)
 * with [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
+
+### CSS Preprocessors
+* [Sass](http://sass-lang.com)
+
+### Front-End Frameworks
+* [Foundation](http://foundation.zurb.com/)
+* [Bootstrap](http://getbootstrap.com/)
 
 ### JavaScript Libraries
 * [jQuery](http://jquery.com)
