@@ -100,15 +100,15 @@ Do not use IDs in stylesheets.
 
 ### Don't overspecify styles
 
-* **Bad:** `.container .header ul li a`
-* **Good:** `.header a`
+* **Avoid:** `.container .header ul li a`
+* **Use:** `.header a`
 
 *See [Sass: Nesting](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#nesting) for additional information.*
 
 Avoid specifying tag names with classes (wherever possible).
 
-* **Bad:** `ul.nav`
-* **Good:** `.nav`
+* **Avoid:** `ul.nav`
+* **Use:** `.nav`
 
 ### Avoid child and sibling selectors (`+`, `~`, `>`)
 
@@ -121,8 +121,8 @@ Use class names instead (wherever possible).
 * Only use module-specific names if the style will not be reused elsewhere
 * Use specificity to override specific styles rather than creating a new class when elements already exist in the base/global styles
  * Don't create new style definitions (`.containerBtn`) that duplicate pre-existing styles (`.btn`)
- * **Bad:** `.moduleName-header { }`
- * **Good:** `.moduleName .header { }`
+ * **Avoid:** `.moduleName-header { }`
+ * **Use:** `.moduleName .header { }`
 * Try to keep specificity to two levels. If there is a need to target deeper/nested elements, use the module name and a class for that element, skipping any elements in between to keep specificity to a minimum, e.g. 
 `.moduleName .headerIcon` for:
 ```
