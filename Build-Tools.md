@@ -24,9 +24,9 @@ We have a preference for [Gulp](http://gulpjs.com/), though there are some legac
  * `/node_modules` should be excluded from source control
  * This step may take a few minutes as it downloads and installs all modules
  * If permission errors occur, the command may need to be run as a `sudo` user / administrator
-6. Create a `Gulpfile.js` (start from [EnlBase Gulpfile.js](https://github.com/EnlightenAgency/EnlBase/blob/master/Gulpfile.js))
+6. Create a `Gulpfile.js` (start from [Gulpfile.js](https://github.com/EnlightenAgency/EnlBase/blob/master/Gulpfile.js))
  * Update paths and other configurations for project as necessary
- * See [EnlBase Gulpfile-additional-options.js](https://github.com/EnlightenAgency/EnlBase/blob/master/Gulpfile-additional-options.js) for other tasks or setup options to include as-needed, as well as recommendations
+ * See [Gulpfile-additional-options.js](https://github.com/EnlightenAgency/EnlBase/blob/master/Gulpfile-additional-options.js) for other tasks or setup options to include as-needed, as well as recommendations
 
 ### Running Gulp
 
