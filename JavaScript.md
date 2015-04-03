@@ -31,7 +31,7 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 * Use line spaces and indentation to maintain code readability
 * Quotes
  * Prefer single quotes rather than double quotes
-    * Be consistent in the use of single or double quotes within the same file, e.g. when dealing with external scripts/plugin files
+ * Be consistent in the use of single or double quotes within the same file, e.g. when dealing with external scripts/plugin files
 
 ## Linting
 
