@@ -22,10 +22,24 @@ src
       |-- [namespace]
 ```
 
-## Standard Tools
+## Standard Tools List
 
-* Git (with SourceTree)
-* Gulp
-* jQuery
-* AngularJS
-* Sublime Text / PhpStorm / Visual Studio
+### Source Control
+* [Git](http://git-scm.com/downloads)
+* (with [SourceTree](http://www.sourcetreeapp.com/))
+
+### Build Tools
+* [Node](https://nodejs.org/)
+* with [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
+
+### JavaScript Libraries
+* [jQuery](http://jquery.com)
+
+### JavaScript Frameworks
+* [AngularJS](http://angularjs.org)
+
+### Text Editors & IDEs
+
+* [Sublime Text](http://www.sublimetext.com/)
+* [PhpStorm](https://www.jetbrains.com/phpstorm/)
+* [Visual Studio](https://www.visualstudio.com/)
