@@ -34,8 +34,12 @@ These are the standard/preferred front-end tools that we use.
 * [Node](https://nodejs.org/)
 * with [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
 
+*See [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools#gulp) for more info.*
+
 ### CSS Preprocessors
 * [Sass](http://sass-lang.com)
+
+*See [CSS - Sass Guidelines](https://github.com/EnlightenAgency/EnlBase/wiki/CSS#sass-guidelines) for more info.*
 
 ### Front-End Frameworks
 * [Foundation](http://foundation.zurb.com/)
@@ -44,13 +48,15 @@ These are the standard/preferred front-end tools that we use.
 ### JavaScript Libraries
 * [jQuery](http://jquery.com)
 
+*See [JavaScript - jQuery](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#jquery) for more info.*
+
 ### JavaScript Frameworks
 * [AngularJS](http://angularjs.org)
 
 ### Text Editors & IDEs
 
-*See supervisor for licensing information.*
-
 * [Sublime Text](http://www.sublimetext.com/)
 * [PhpStorm](https://www.jetbrains.com/phpstorm/)
 * [Visual Studio](https://www.visualstudio.com/)
+
+*See supervisor for licensing information.*
