@@ -102,8 +102,8 @@ Use `//` for comments.
 
 Prefer separate, named functions rather than nesting anonymous functions.
 
-* **Bad:** `$('selector').on('click', function(e) { functionName(e); });`
-* **Good:** `$('selector').on('click', functionName);`
+* **Avoid:** `$('selector').on('click', function(e) { functionName(e); });`
+* **Use:** `$('selector').on('click', functionName);`
 
 ### Anonymous Functions
 
