@@ -15,7 +15,7 @@ We have a preference for [Gulp](http://gulpjs.com/), though there are some legac
  2. Ensure that you can type `gulp` and it is found in your path
    * If not, you may need to restart the command prompt or terminal window, or you may need to restart your computer
 3. Navigate to the project folder root
-4. Create a `package.json` file (see example in [EnlBase package.json](https://github.com/EnlightenAgency/EnlBase/blob/master/package.json)) that includes the `devDependencies` required for the project. *Skip this step if `package.json` already exists.*
+4. Create a `package.json` file (see example in [package.json](https://github.com/EnlightenAgency/EnlBase/blob/master/package.json)) that includes the `devDependencies` required for the project. *Skip this step if `package.json` already exists.*
  * `package.json` is used by Node and NPM as a configuration file for the project
  * For build tool use, we should always add modules to the `devDependencies` object in `package.json` (`dependencies` object is for Node server dependencies that should exist in the production environment as well as development)
  * If setting up `package.json` from scratch, as modules are installed via `npm install`, add the `--save-dev` flag to add them to `devDependencies`
