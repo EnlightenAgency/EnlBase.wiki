@@ -30,6 +30,7 @@ We have a preference for [Gulp](http://gulpjs.com/), though there are some legac
 
 ### Running Gulp
 
-Run `gulp` in the command line from your project root (the folder that contains your `Gulpfile.js`) to execute the default task.
+Run Gulp in the command line from your project root (the folder that contains your `Gulpfile.js`):
 
-Run `gulp TASKNAME` to execute a specific task.
+* `gulp` - execute the default task
+* `gulp TASKNAME` - execute a specific task
