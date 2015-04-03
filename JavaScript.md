@@ -105,7 +105,7 @@ Prefer separate, named functions rather than nesting anonymous functions.
 * **Bad:** `$('selector').on('click', function(e) { functionName(e); });`
 * **Good:** `$('selector').on('click', functionName);`
 
-## Anonymous Functions
+### Anonymous Functions
 
 Use cases:
 * Creation of new scope blocks
@@ -117,7 +117,7 @@ $('selector').on('click', function(e) {
 });
 ```
 
-## Eval
+### Eval
 
 There are very few reasons to ever use `eval`. The preference should always be to use a library or built-in browser functions to deserialize JSON strings. 
 
