@@ -49,6 +49,8 @@ These are the standard/preferred front-end tools that we use.
 
 ### Text Editors & IDEs
 
+*See supervisor for licensing information.*
+
 * [Sublime Text](http://www.sublimetext.com/)
 * [PhpStorm](https://www.jetbrains.com/phpstorm/)
 * [Visual Studio](https://www.visualstudio.com/)
