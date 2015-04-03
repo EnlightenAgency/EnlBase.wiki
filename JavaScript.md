@@ -98,7 +98,7 @@ Use `//` for comments.
 
 *NOTE:* PhpStorm comments need to be formatted `/**`. Do we want to address this?
 
-## Callback Functions
+### Callback Functions
 
 Prefer separate, named functions rather than nesting anonymous functions.
 
