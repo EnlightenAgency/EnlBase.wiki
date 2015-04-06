@@ -17,7 +17,7 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
  * **Why?** Some files need to be executed as soon as possible
 
 ### CSS
-* Place `<link rel="stylesheet">` calls in the `<head>`
+Place `<link rel="stylesheet">` calls in the `<head>`
 
 ## HTML5
 If support for IE8 is required, then include a JS shim, such as:
