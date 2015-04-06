@@ -64,7 +64,7 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 
 ## Browser prefixes
 
-We would prefer to use an autoprefixer - see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools) for more information. If not using an autoprefixer:
+We would prefer to use an autoprefixer - see [Gulpfile.js](https://github.com/EnlightenAgency/EnlBase/blob/master/Gulpfile.js) for more information. If not using an autoprefixer:
 
 * Unprefixed style should always be last in the ruleset
  * **Why?** As browsers start to support unprefixed styles, last styles defined will override previous styles. If supported, the browser will use the standard, unprefixed version.
