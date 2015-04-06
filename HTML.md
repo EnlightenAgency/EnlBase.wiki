@@ -42,7 +42,7 @@ Use when semantically logical.
 
 ## `id`s vs. `class`es
 
-Always use classes.
+Always use classes for styling.
 
 Only use IDs for the following circumstances:
 * necessary for markup (such as on `input`s to associate labels)
