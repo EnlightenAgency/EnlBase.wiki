@@ -58,6 +58,7 @@ projectName.pages.samplePage = (function() {
         return _pageVar;
     }
 
+    // if this is a self-initializing module, call init() before return
     init();
 
     return {
@@ -68,6 +69,16 @@ projectName.pages.samplePage = (function() {
 // Use (i.e. in a different module):
 projectName.pages.samplePage.pageFunction();
 // returns _pageVar value
+```
+
+### Initialization of modules
+
+If all scripts have been concatenated (see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools)) initialize modules as needed by page or template with a `script` block before the closing `</body>` tag.
+
+```
+<script>
+    projectName.pages.samplePage.init();
+</script>
 ```
 
 ### Closures
