@@ -1,5 +1,7 @@
 # Enlighten Front-End Standards
 
+# test from norm
+
 ## Project Structure
 
 This is the recommended file structure for new projects:
