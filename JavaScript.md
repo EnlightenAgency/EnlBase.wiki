@@ -44,82 +44,32 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 
 ## Script Structure
 
-### Revealing Module Pattern
+### Defining Variables 
 
+Define all variables at the top of a function.
+
+* Use comments to separate variables into groups and describe the purpose if necessary
+* Allows for easy scanning of a function's variables, and consistency between functions
+
+Be consistent across a project with use of prefacing variable declarations with the `var` keyword. Either always use `var` on each line, or state it once and separate all following declarations with a comma:
 ```
-projectName.pages.samplePage = (function() {
-    var _pageVar;
-  
-    function init() {
-        // do page specific stuff on module execution
-    }
+var myVar1 = '1';
+var myVar2 = '2';
 
-    function pageFunction() {
-        return _pageVar;
-    }
-
-    // if this is a self-initializing module, call init() before return
-    init();
-
-    return {
-        pageFunction: pageFunction
-    }
-})();
-
-// Use (i.e. in a different module):
-projectName.pages.samplePage.pageFunction();
-// returns _pageVar value
+var myVar1 = '1',
+    myVar2 = '2'; 
 ```
-
-### Initialization of modules
-
-If all scripts have been concatenated (see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools)) initialize modules as needed by page or template with a `script` block before the closing `</body>` tag.
-
-```
-<script>
-    projectName.pages.samplePage.init();
-</script>
-```
-
-### Closures
-
-*Related to the module pattern.* The functions created inside the scope of the module will be closures over the private elements in that module.
-
-**Definition:** "A closure is created when a function is returned from another function, retaining its original scope."
-
-* Functions that are returned from another function while referencing variable(s) defined in the first function's scope create a closure and retain the value of those variables, even if the returned function is called from a different scope.
-* Variables referenced in the closure cannot be garbage collected when the first function is complete, and could create a memory leak
-
-**Closure example:**
-```
-var foo = (function() {
-    var bar = 'baz';
-    return function() { return bar; }
-})();
-
-foo(); // returns the value of bar, which is 'baz'
-bar; // undefined, out of scope
-```
-
-### Comments
-
-Use `//` for comments.
-
-* **Why?** If the characters `//` are consistently used for authoring comments, then the combination `/*...*/` can be used to comment out entire sections of code during development and debugging phases, because JavaScript does not allow comments to be nested using `/*...*/`.
-
-*NOTE:* PhpStorm comments need to be formatted `/**`. Do we want to address this?
-
-### Callback Functions
-
-Prefer separate, named functions rather than nesting anonymous functions.
-
-* **Avoid:** `$('selector').on('click', function(e) { functionName(e); });`
-* **Use:** `$('selector').on('click', functionName);`
 
 ### Anonymous Functions
 
-Use cases:
-* Creation of new scope blocks
+Prefer the use of named function declarations over assigning anonymous functions to variables
+
+* **Avoid:** `var myVar = function(){}`
+* **Use:** `function myFunc(){}`
+
+**Potential Use cases:**
+
+* Creation of new scope blocks (See [IIFEs](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#iife))
 * To pass variables from an event handler to callback function, e.g.:
 ```
 var anotherVar = 'A new var';
@@ -128,13 +78,135 @@ $('selector').on('click', function(e) {
 });
 ```
 
+### Callback Functions
+
+Use callback functions to pass functions as arguments to other functions, often with the expectation that the callback will execute asynchronously after something happens. Like with function declarations, prefer separate, named functions rather than nesting anonymous functions.
+
+* **Avoid:** `$('selector').on('click', function(e) { functionName(e); });`
+* **Use:** `$('selector').on('click', functionName);`
+
+### Promises
+
+_Need some info about promises?_
+
 ### Eval
 
 There are very few reasons to ever use `eval`. The preference should always be to use a library or built-in browser functions to deserialize JSON strings. 
 
 * `$.parseJSON(jsonString);`
-* `json.parse(jsonString);`
+* `JSON.parse(jsonString);`
 
+### IIFE
+
+Use an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/) (Immediately Invoked Function Expression) to encapsulate logic or when you need to create a new scoping block. 
+
+* IIFE's are anonymous function expressions that execute immediately without polluting the current scope.
+* Always use the wrapping set of parens, even when not specifically necessary, as a matter of convention that indicates to other developers that the function is an IIFE and will be immediately invoked.
+
+```(function() {
+   // variables defined here are not available in the outer scope
+})();```
+
+### Revealing Module Pattern
+
+Use the [Revealing Module Pattern](http://addyosmani.com/resources/essentialjsdesignpatterns/book/#revealingmodulepatternjavascript) to structure JavaScript files. This pattern:
+
+* encapsulates code to prevent variables and functions from leaking into the global scope.
+* allows for private variables that are usable inside the module, but are protected from the outside world.
+* allows the syntax of our scripts to be more consistent. 
+* makes it more clear at the end of the module which of our functions and variables may be accessed publicly which eases readability.
+
+Some keys when using the Revealing Module Pattern
+
+* Assign the returned module to the app namespace to keep all application variables name-spaced to a single exposed app variable. (App variable should be appropriately named based on the project.)
+* Define a single module per file.
+* Use underscores for private variables that don't get exposed
+ * `var _myPrivateVar;` vs. `var myPublicVar;`
+
+```
+// Assign the module to a namespace variable.
+app.moduleA = (function() {
+    var _privateVar;
+    var publicVar;
+
+    function init() {
+       // if the module needs initialization, use an init function 
+       // so the entry point for modules is consistent
+    }
+
+    // define internal functions a variables
+    function foo() {}
+    function _bar() {}
+
+    // if the module can be self-instantiated anytime it is loaded, call init before returning the module
+    init();
+
+    return {
+        // expose the elements that should be publicly accessible for the module
+        init: init, 
+        publicVar: publicVar,
+        foo: foo
+    };
+})();
+
+// Use (i.e. in a different module):
+app.moduleA.foo();
+
+```
+
+### Initialization of modules
+
+If all scripts have been concatenated (see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools)) initialize modules as needed by page or template with a `script` block before the closing `</body>` tag.
+
+```
+<script>
+    app.moduleA.init();
+</script>
+```
+
+### Closures
+
+Functions created inside the scope of the module will form closures over the elements in that module.
+
+**Definition:** "A closure is created when a function is returned from another function, retaining its original scope."
+
+* Closure are created in the Module Pattern by virtue of the functions that are referenced in the returned object.
+* Functions that are returned from another function while referencing variable(s) defined in the first function's scope create a closure and retain the value of those variables, even if the returned function is called from a different scope.
+* Variables referenced in the closure cannot be garbage collected when the first function is complete, and could create a memory leak.
+
+**Closure example:**
+```
+var foo = (function() {
+    var _bar = 'baz';
+    function getBar() { return _bar; }
+    return {
+        getBar: getBar
+    };
+})();
+
+foo.getBar(); // returns the value of _bar, which is 'baz'
+console.log(_bar); // 'undefined', _bar is out of scope
+```
+
+### Comments
+
+Use `//` for comments.
+
+* **Why?** If the characters `//` are consistently used for authoring comments, then the combination `/*...*/` can be used to comment out entire sections of code during development and debugging phases, because JavaScript does not allow comments to be nested using `/*...*/`.
+
+An exception to this recommendation would be if a project is using [JSDoc comments](http://usejsdoc.org/about-getting-started.html) to document functions. JSDoc comments can be parsed by IDEs like IntelliJ IDEA (including WebStorm/PHPStorm) and NetBeans to provide code completion and other real-time coding assistance. JSDoc blocks start with `/**` to indicate to a parsing engine it is a JSDoc comment, and not a standard comment. 
+
+Sample JSDoc comment:
+```
+/**
+ * Represents a book.
+ * @constructor
+ * @param {string} title - The title of the book.
+ * @param {string} author - The author of the book.
+ */
+function Book(title, author) {
+}
+```
 ## jQuery
 
 * If starting a brand new project, begin with the latest available final version of [jQuery](http://jquery.com)
@@ -172,3 +244,5 @@ There are very few reasons to ever use `eval`. The preference should always be t
 ### AngularJS
 
 We have internal expertise and preferences for [AngularJS](http://www.angularjs.org), making it our recommended JavaScript framework when one is required.
+
+See [reStart Angular](https://github.com/EnlightenAgency/restart-angular) by [Kim Maida](https://github.com/kmaida) for a sample starter project using best practices.
