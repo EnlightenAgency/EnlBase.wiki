@@ -98,10 +98,9 @@ There are very few reasons to ever use `eval`. The preference should always be t
 
 ### IIFE
 
-Use an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/) (Immediately Invoked Function Expression) to encapsulate logic or when you need to create a new scoping block. 
+Use an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expression/) (Immediately Invoked Function Expression) to encapsulate logic or when you need to create a new scoping block. IIFEs are anonymous function expressions that execute immediately without polluting the current scope.
 
-* IIFE's are anonymous function expressions that execute immediately without polluting the current scope.
-* Always use the wrapping set of parens, even when not specifically necessary, as a matter of convention that indicates to other developers that the function is an IIFE and will be immediately invoked.
+* Always use the wrapping set of parens, even when not specifically necessary, as a matter of convention that indicates to other developers that the function is an IIFE and will be immediately invoked
 
 ```
 (function() {
@@ -113,10 +112,10 @@ Use an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expr
 
 Use the [Revealing Module Pattern](http://addyosmani.com/resources/essentialjsdesignpatterns/book/#revealingmodulepatternjavascript) to structure JavaScript files. This pattern:
 
-* encapsulates code to prevent variables and functions from leaking into the global scope.
-* allows for private variables that are usable inside the module, but are protected from the outside world.
-* allows the syntax of our scripts to be more consistent. 
-* makes it more clear at the end of the module which of our functions and variables may be accessed publicly which eases readability.
+* encapsulates code to prevent variables and functions from leaking into the global scope
+* allows for private variables that are usable inside the module, but are protected from the outside world
+* allows the syntax of our scripts to be more consistent.
+* makes it more clear at the end of the module which of our functions and variables may be accessed publicly which eases readability
 
 Some keys when using the Revealing Module Pattern
 
