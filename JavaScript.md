@@ -167,6 +167,12 @@ If all scripts have been concatenated (see [Build Tools](https://github.com/Enli
 </script>
 ```
 
+### Object Creation
+
+AKA - `new` vs. `Object.create()`
+
+_put stuff about new vs Object.create() here, include how to make constructor methods using the Revealing Module Pattern, sample code, benefits of the two ways of creating objects_
+
 ### Closures
 
 Functions created inside the scope of the module will form closures over the elements in that module.
@@ -249,9 +255,3 @@ function Book(title, author) {
 We have internal expertise and preferences for [AngularJS](http://www.angularjs.org), making it our recommended JavaScript framework when one is required.
 
 See [reStart Angular](https://github.com/EnlightenAgency/restart-angular) by [Kim Maida](https://github.com/kmaida) for a sample starter project using best practices.
-
-## Object Creation
-
-AKA - `new` vs. `Object.create()`
-
-_put stuff about new vs Object.create() here, include how to make constructor methods using the Revealing Module Pattern, sample code, benefits of the two ways of creating objects_
