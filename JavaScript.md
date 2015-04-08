@@ -137,7 +137,7 @@ app.moduleA = (function() {
        // so the entry point for modules is consistent
     }
 
-    // define internal functions a variables
+    // Prefer named function declarations over assigning anonymous functions to variables
     function foo() {}
     function _bar() {}
 
