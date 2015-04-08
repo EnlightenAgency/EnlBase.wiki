@@ -136,7 +136,7 @@ app.moduleA = (function() {
        // so the entry point for modules is consistent
     }
 
-    // Prefer named function declarations over assigning anonymous functions to variables
+    // use named function declarations rather than assigning anonymous functions to variables
     function foo() {}
     function _bar() {}
 
