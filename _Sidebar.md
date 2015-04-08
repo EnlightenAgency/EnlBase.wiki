@@ -26,6 +26,7 @@
  * [Script Structure](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#script-structure)
  * [jQuery](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#jquery)
  * [JS Frameworks](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#js-frameworks)
+ * [Object Creation](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#object-creation)
 * [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools)
  * [Gulp](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools#gulp)
 * [Plugins](https://github.com/EnlightenAgency/EnlBase/wiki/Plugins) **TODO**
