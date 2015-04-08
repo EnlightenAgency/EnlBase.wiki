@@ -103,9 +103,11 @@ Use an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expr
 * IIFE's are anonymous function expressions that execute immediately without polluting the current scope.
 * Always use the wrapping set of parens, even when not specifically necessary, as a matter of convention that indicates to other developers that the function is an IIFE and will be immediately invoked.
 
-```(function() {
+```
+(function() {
    // variables defined here are not available in the outer scope
-})();```
+})();
+```
 
 ### Revealing Module Pattern
 
