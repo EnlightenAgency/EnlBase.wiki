@@ -125,6 +125,7 @@ Some keys when using the Revealing Module Pattern
 * Use underscores for private variables that don't get exposed
  * `var _myPrivateVar;` vs. `var myPublicVar;`
 
+**Example of the Reveal Module Pattern:**
 ```
 // Assign the module to a namespace variable.
 app.moduleA = (function() {
