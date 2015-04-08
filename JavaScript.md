@@ -62,12 +62,12 @@ var myVar1 = '1',
 
 ### Anonymous Functions
 
-Prefer the use of named function declarations over assigning anonymous functions to variables
+We prefer the use of named function declarations over assigning anonymous functions to variables.
 
 * **Avoid:** `var myVar = function(){}`
 * **Use:** `function myFunc(){}`
 
-**Potential Use cases:**
+**Potential use cases:**
 
 * Creation of new scope blocks (See [IIFEs](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#iife))
 * To pass variables from an event handler to callback function, e.g.:
