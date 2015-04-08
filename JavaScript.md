@@ -157,7 +157,7 @@ To use exposed methods (i.e. in a different module):
 app.moduleA.foo();
 ```
 
-### Initialization of modules
+#### Initialization of modules
 
 If all scripts have been concatenated (see [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools)) initialize modules as needed by page or template with a `script` block before the closing `</body>` tag.
 
