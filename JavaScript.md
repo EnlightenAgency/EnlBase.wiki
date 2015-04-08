@@ -145,16 +145,17 @@ app.moduleA = (function() {
     init();
 
     return {
-        // expose the elements that should be publicly accessible for the module
+        // expose the elements that should be publicly accessible for the module,
+        // aka, the module's API
         init: init, 
         publicVar: publicVar,
         foo: foo
     };
 })();
-
-// Use (i.e. in a different module):
+```
+To use exposed methods (i.e. in a different module):
+```
 app.moduleA.foo();
-
 ```
 
 ### Initialization of modules
@@ -249,3 +250,9 @@ function Book(title, author) {
 We have internal expertise and preferences for [AngularJS](http://www.angularjs.org), making it our recommended JavaScript framework when one is required.
 
 See [reStart Angular](https://github.com/EnlightenAgency/restart-angular) by [Kim Maida](https://github.com/kmaida) for a sample starter project using best practices.
+
+## Object Creation
+
+AKA - `new` vs. `Object.create()`
+
+_put stuff about new vs Object.create() here, include how to make constructor methods using the Revealing Module Pattern, sample code, benefits of the two ways of creating objects_
