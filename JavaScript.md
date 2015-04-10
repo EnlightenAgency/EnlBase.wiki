@@ -60,9 +60,9 @@ var myVar1 = '1',
     myVar2 = '2'; 
 ```
 
-### Anonymous Functions
+### Function Definition
 
-We prefer the use of named function declarations over assigning anonymous functions to variables.
+Prefer the use of named function declarations over assigning anonymous functions to variables.
 
 * **Avoid:** `var myVar = function(){}`
 * **Use:** `function myFunc(){}`
@@ -91,10 +91,10 @@ _Need some info about promises?_
 
 ### Eval
 
-There are very few reasons to ever use `eval`. The preference should always be to use a library or built-in browser functions to deserialize JSON strings. 
+There are very few reasons to ever use `eval`. The preference should always be to use built-in browser functions or a library to deserialize JSON strings. 
 
-* `$.parseJSON(jsonString);`
 * `JSON.parse(jsonString);`
+* `$.parseJSON(jsonString);`
 
 ### IIFE
 
@@ -167,19 +167,13 @@ If all scripts have been concatenated (see [Build Tools](https://github.com/Enli
 </script>
 ```
 
-### Object Creation
-
-AKA - `new` vs. `Object.create()`
-
-_put stuff about new vs Object.create() here, include how to make constructor methods using the Revealing Module Pattern, sample code, benefits of the two ways of creating objects_
-
 ### Closures
 
 Functions created inside the scope of the module will form closures over the elements in that module.
 
 **Definition:** "A closure is created when a function is returned from another function, retaining its original scope."
 
-* Closure are created in the Module Pattern by virtue of the functions that are referenced in the returned object.
+* Closures are created in the Module Pattern by virtue of the functions that are referenced in the returned object.
 * Functions that are returned from another function while referencing variable(s) defined in the first function's scope create a closure and retain the value of those variables, even if the returned function is called from a different scope.
 * Variables referenced in the closure cannot be garbage collected when the first function is complete, and could create a memory leak.
 
@@ -196,6 +190,12 @@ var foo = (function() {
 foo.getBar(); // returns the value of _bar, which is 'baz'
 console.log(_bar); // 'undefined', _bar is out of scope
 ```
+
+### Object Creation
+
+AKA - `new` vs. `Object.create()`
+
+_put stuff about new vs Object.create() here, include how to make constructor methods using the Revealing Module Pattern, sample code, benefits of the two ways of creating objects_
 
 ### Comments
 
