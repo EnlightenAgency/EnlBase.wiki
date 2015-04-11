@@ -4,8 +4,8 @@
 
 ### Front End Standards
 * [Front End Standards Home](https://github.com/EnlightenAgency/EnlBase/wiki/Enlighten-Front-End-Standards)
-  * [Project Structure](https://github.com/EnlightenAgency/EnlBase/wiki#project-structure)
-  * [Standard Tools List](https://github.com/EnlightenAgency/EnlBase/wiki#standard-tools-list)
+  * [Project Structure](https://github.com/EnlightenAgency/EnlBase/wiki/Enlighten-Front-End-Standards#project-structure)
+  * [Standard Tools List](https://github.com/EnlightenAgency/EnlBase/wiki/Enlighten-Front-End-Standards#standard-tools-list)
 * [HTML](https://github.com/EnlightenAgency/EnlBase/wiki/HTML)
   * [DocType](https://github.com/EnlightenAgency/EnlBase/wiki/HTML#doctype)
   * [Indentation](https://github.com/EnlightenAgency/EnlBase/wiki/HTML#indentation)
