@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/EnlightenAgency/EnlBase/wiki/)
 
- **Enlighten Front End Standards**
+ **Front End Standards**
  * [Intro](https://github.com/EnlightenAgency/EnlBase/wiki/Enlighten-Front-End-Standards)
     * [Project Structure](https://github.com/EnlightenAgency/EnlBase/wiki#project-structure)
     * [Standard Tools List](https://github.com/EnlightenAgency/EnlBase/wiki#standard-tools-list)
