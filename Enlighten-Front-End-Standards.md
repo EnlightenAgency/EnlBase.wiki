@@ -1,5 +1,3 @@
-# Enlighten Front-End Standards
-
 ## Project Structure
 
 This is the recommended file structure for new projects:
