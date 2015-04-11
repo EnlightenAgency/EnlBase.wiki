@@ -34,5 +34,5 @@
   * [Gulp](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools#gulp)
 * [Plugins](https://github.com/EnlightenAgency/EnlBase/wiki/Plugins) **TODO**
 
-## Setup Documentation
+### Setup Documentation
 * [Gulp Setup](https://github.com/EnlightenAgency/EnlBase/wiki/Gulp-Setup)
