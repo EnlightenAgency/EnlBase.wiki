@@ -5,4 +5,11 @@ We have a preference for [Gulp](http://gulpjs.com/), though there are some legac
 ## Gulp
 * See [Gulp Setup Documentation](https://github.com/EnlightenAgency/EnlBase/wiki/Gulp-Setup) for detailed instructions on getting Gulp setup and running locally.
 
-*Rest of Gulp Standards should go into how the file is structured, etc*
+The Gulp file should be structured as follows:
+* `Require` statements including any modules or external files needed
+* Project specific variables setting up file paths or other custom functionality
+* Task functions
+* Task definitions
+ * Task definitions should just reference the functions for that task, should not use anonymous functions
+    * **Avoid**: `gulp.task('scripts', function() { /*...*/ });`
+    * **Use**: `gulp.task('scripts', scripts);` (where `scripts` is a function declared elsewhere)
