@@ -1,3 +1,4 @@
-### Documents and Standards
+### Standards
 
 * [Enlighten Front End Standards](https://github.com/EnlightenAgency/EnlBase/wiki/Enlighten-Front-End-Standards)
+* [Setup Instructions](https://github.com/EnlightenAgency/EnlBase/wiki/Setup-Instructions)
