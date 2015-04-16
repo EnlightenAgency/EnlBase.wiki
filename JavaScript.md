@@ -85,16 +85,32 @@ Use callback functions to pass functions as arguments to other functions, often 
 * **Avoid:** `$('selector').on('click', function(e) { functionName(e); });`
 * **Use:** `$('selector').on('click', functionName);`
 
-### Promises
-
-_Need some info about promises?_
-
 ### Eval
 
 There are very few reasons to ever use `eval`. The preference should always be to use built-in browser functions or a library to deserialize JSON strings. 
 
 * `JSON.parse(jsonString);`
 * `$.parseJSON(jsonString);`
+
+### Comments
+
+Use `//` for comments.
+
+* **Why?** If the characters `//` are consistently used for authoring comments, then the combination `/*...*/` can be used to comment out entire sections of code during development and debugging phases, because JavaScript does not allow comments to be nested using `/*...*/`.
+
+An exception to this recommendation would be if a project is using [JSDoc comments](http://usejsdoc.org/about-getting-started.html) to document functions. JSDoc comments can be parsed by IDEs like IntelliJ IDEA (including WebStorm/PHPStorm) and NetBeans to provide code completion and other real-time coding assistance. JSDoc blocks start with `/**` to indicate to a parsing engine it is a JSDoc comment, and not a standard comment. 
+
+Sample JSDoc comment:
+```
+/**
+ * Represents a book.
+ * @constructor
+ * @param {string} title - The title of the book.
+ * @param {string} author - The author of the book.
+ */
+function Book(title, author) {
+}
+```
 
 ### IIFE
 
@@ -197,25 +213,6 @@ AKA - `new` vs. `Object.create()`
 
 _put stuff about new vs Object.create() here, include how to make constructor methods using the Revealing Module Pattern, sample code, benefits of the two ways of creating objects_
 
-### Comments
-
-Use `//` for comments.
-
-* **Why?** If the characters `//` are consistently used for authoring comments, then the combination `/*...*/` can be used to comment out entire sections of code during development and debugging phases, because JavaScript does not allow comments to be nested using `/*...*/`.
-
-An exception to this recommendation would be if a project is using [JSDoc comments](http://usejsdoc.org/about-getting-started.html) to document functions. JSDoc comments can be parsed by IDEs like IntelliJ IDEA (including WebStorm/PHPStorm) and NetBeans to provide code completion and other real-time coding assistance. JSDoc blocks start with `/**` to indicate to a parsing engine it is a JSDoc comment, and not a standard comment. 
-
-Sample JSDoc comment:
-```
-/**
- * Represents a book.
- * @constructor
- * @param {string} title - The title of the book.
- * @param {string} author - The author of the book.
- */
-function Book(title, author) {
-}
-```
 ## jQuery
 
 * If starting a brand new project, begin with the latest available final version of [jQuery](http://jquery.com)
