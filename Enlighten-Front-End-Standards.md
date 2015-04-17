@@ -1,3 +1,5 @@
+![xkcd](http://imgs.xkcd.com/comics/code_quality.png)
+
 ## Project Structure
 
 This is the recommended file structure for new projects:
