@@ -40,7 +40,7 @@ Use when semantically logical.
 
 *Not limited to the above, see: [W3 HTML5 New Elements](http://www.w3.org/TR/html5-diff/#new-elements).*
 
-## ids vs. classes
+## `id`s vs. `class`es
 
 Always use classes for styling.
 
