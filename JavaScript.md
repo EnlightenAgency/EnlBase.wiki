@@ -12,7 +12,7 @@
 * **vendors/** - for third-party JS files
 * **data/** - for JSON files
 * **[namespace]/** - e.g. `UM`, `UDR`, etc. for custom, project-based code
- * Don't just dump all hand-written coded files at the root
+ * Don't add hand-written coded files at the js root folder
  * Categorize into sub-folders as needed
    * e.g. plugins/, controls/, pages/ etc.
    * Match code namespacing to folder structure
