@@ -32,7 +32,7 @@
   * [Object Creation](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#object-creation)
 * [Build Tools](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools)
   * [Gulp](https://github.com/EnlightenAgency/EnlBase/wiki/Build-Tools#gulp)
-* [Plugins](https://github.com/EnlightenAgency/EnlBase/wiki/Plugins) **TODO**
+* [Plugins](https://github.com/EnlightenAgency/EnlBase/wiki/Plugins) 
 
 ### Setup Documentation
 * [Gulp Setup](https://github.com/EnlightenAgency/EnlBase/wiki/Gulp-Setup)
