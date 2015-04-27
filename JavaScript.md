@@ -6,13 +6,11 @@
  |-- js
       |-- vendors
       |-- data
-      |-- dist
       |-- [namespace]
 ...
 ```
 * **vendors/** - for third-party JS files
 * **data/** - for JSON files
-* **dist/** - for output compiled files
 * **[namespace]/** - e.g. `UM`, `UDR`, etc. for custom, project-based code
  * Don't just dump all hand-written coded files at the root
  * Categorize into sub-folders as needed
@@ -25,7 +23,7 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 
 ## Brackets and Formatting
 
-* Starting backet always on the same line
+* Starting bracket always on the same line
  * **Why?** Avoids issues with automatic semicolon insertion
 * Use semicolons: do not rely on automatic semicolon insertion
 * Use line spaces and indentation to maintain code readability
@@ -67,7 +65,9 @@ Prefer the use of named function declarations over assigning anonymous functions
 * **Avoid:** `var myVar = function(){}`
 * **Use:** `function myFunc(){}`
 
-**Potential use cases:**
+### Using anonymous functions
+
+The use cases for using anonymous functions instead of creating a named function include:
 
 * Creation of new scope blocks (See [IIFEs](https://github.com/EnlightenAgency/EnlBase/wiki/JavaScript#iife))
 * To pass variables from an event handler to callback function, e.g.:
