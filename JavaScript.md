@@ -207,12 +207,6 @@ foo.getBar(); // returns the value of _bar, which is 'baz'
 console.log(_bar); // 'undefined', _bar is out of scope
 ```
 
-### Object Creation
-
-AKA - `new` vs. `Object.create()`
-
-_put stuff about new vs Object.create() here, include how to make constructor methods using the Revealing Module Pattern, sample code, benefits of the two ways of creating objects_
-
 ## jQuery
 
 * If starting a brand new project, begin with the latest available final version of [jQuery](http://jquery.com)
