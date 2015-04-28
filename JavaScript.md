@@ -42,6 +42,16 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 
 ## Script Structure
 
+### Strict Mode
+
+Use strict mode for all JavaScript by adding `'use strict';` as the top line inside each module. For more information, see this [post by John Resig](http://ejohn.org/blog/ecmascript-5-strict-mode-json-and-more/) which describes strict mode.
+
+* **Why?** Strict mode helps out in a couple ways:
+ * It catches some common coding mistakes, throwing exceptions. (i.e. forgetting to declare a variable with `var`)
+ * It prevents, or throws errors, when relatively "unsafe" actions are taken (such as gaining access to the global object).
+ * It disables JavaScript features that are confusing or poorly thought out.
+ * The syntax is compatible with all browsers whether they support strict mode or not, so there is no reason not to include it.
+
 ### Defining Variables 
 
 Define all variables at the top of a function.
@@ -57,6 +67,10 @@ var myVar2 = '2';
 var myVar1 = '1',
     myVar2 = '2'; 
 ```
+
+### Conditional Logic
+
+For complex branching logic, prefer to use a hash map (object with key/value pairs) for value lookups over a `switch` statement or long `if/else if/else` blocks.
 
 ### Function Definition
 
@@ -140,7 +154,7 @@ Some keys when using the Revealing Module Pattern
 * Use underscores for private variables that don't get exposed
  * `var _myPrivateVar;` vs. `var myPublicVar;`
 
-**Example of the Reveal Module Pattern:**
+**Example of the Revealing Module Pattern:**
 ```
 // Assign the module to a namespace variable.
 app.moduleA = (function() {
