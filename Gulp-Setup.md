@@ -29,6 +29,6 @@ Run Gulp in the command line from your project root (the folder that contains yo
 * `gulp` - execute the default task
 * `gulp TASKNAME` - execute a specific task
 
-## Debugging Tip
+### Debugging Tip
 
 If you find yourself unable to run gulp and encounter a "npm ERR! Error: Cannot find module 'readable-stream'" error, just delete the entire /node_modules folder and redo npm install.
