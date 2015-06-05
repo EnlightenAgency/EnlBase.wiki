@@ -1,4 +1,3 @@
-# Bitbucket Repo Management
 * User access to repos is managed via GROUPS
  * We try not to associate individual USERS with repos for ease of admin.
 * GROUPS are managed at the TEAM level - Admins are able to create new Groups as needed.
