@@ -1,10 +1,10 @@
 1. Setting up Gulp
 0. Check to see if node is installed on your machine:
  * Mac:
-  * Launch Terminal
-  * Enter "node -v" 
+  ** Launch Terminal
+  ** Enter "node -v" 
  * Windows 
-  * [TODO]
+  ** [TODO]
 1. Install Node (if not already installed on your computer) from [http://nodejs.org](http://nodejs.org)
  * Make sure installed version is `0.10.x` or higher
  * Installing Node will also install `npm`, the Node Package Manager that will be used to install all other build tool modules
