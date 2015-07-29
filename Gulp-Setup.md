@@ -1,4 +1,4 @@
-1. Setting up Gulp
+##Setting up Gulp
 0. Check to see if node is installed on your machine:
  * Mac:
   ** Launch Terminal
