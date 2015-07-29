@@ -3,9 +3,8 @@
   * Mac:
     * Launch Terminal
     * Enter "node -v"
-    * If a version number is returned (Example: "v0.12.6") node is installed. If the returned version number is 0.10.x or higher, move on to step 3, below.
-    * If you get an error, or if the version is older than 0.10.x, install Node from http://nodejs.org
-    * Installing Node will also install npm, the Node Package Manager that will be used to install all other build tool modules.
+    * If a version number is returned (Example: "v0.12.6") node is installed. If the returned version number is 0.10.x or higher, skip to step 3, below.
+    * If you get an error, or if the version is older than 0.10.x, proceed to step 2.
   * Windows
     * [TODO]
 1. Install Node (if not already installed on your computer) from [http://nodejs.org](http://nodejs.org)
@@ -14,6 +13,7 @@
 2. Install Gulp globally
  1. In a command prompt / terminal, type `npm install -g gulp`
    * If it fails, you may need to run the command as Administrator
+    * Mac: `sudo npm install -g gulp`
  2. Ensure that you can type `gulp` and it is found in your path
    * If not, you may need to restart the command prompt or terminal window, or you may need to restart your computer
 3. Navigate to the project folder root
