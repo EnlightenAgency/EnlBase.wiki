@@ -17,7 +17,8 @@
     * OS X: `sudo npm install -g gulp`
     * Windows: [TODO]
  2. Ensure that you can type `gulp` and it is found in your path
-   * If not, you may need to restart the command prompt or terminal window, or you may need to restart your computer
+   * You should see a message from Gulp, similar to `Local gulp not found in [dir] Try running: npm install gulp`. That indicates the Gulp has been found at the command prompt successfully.
+   * If Gulp is not found from the command prompt, you may need to restart the command prompt or terminal window, or you may need to restart your computer
 
 3. Navigate to the project folder root
 
