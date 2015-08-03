@@ -1,8 +1,7 @@
 ##Setting up Gulp
 0. Check to see if node is installed on your machine:
-  * OS X:
-    * Launch Terminal (Mac OS) or CMD (Windows)
-    * Type `node -v`
+  * Launch Terminal (Mac OS) or CMD (Windows)
+  * Type `node -v`
   * If a version number is returned (Example: `v0.12.6`), then node is installed. If the returned version number is 0.10.x or higher, skip to step 3, below.
   * If you get an error, or if the version is older than 0.10.x, proceed to step 2.
 
