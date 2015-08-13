@@ -28,6 +28,7 @@
  * `package.json` is used by Node and NPM as a configuration file for the project
  * For build tool use, we should always add modules to the `devDependencies` object in `package.json` (`dependencies` object is for Node server dependencies that should exist in the production environment as well as development)
  * If setting up `package.json` from scratch, as modules are installed via `npm install`, add the `--save-dev` flag to add them to `devDependencies`
+ * If starting from an existing `package.json` file, check the various plugin versions and update accordingly before going on to the next step
 
 5. Run `npm install` from the project root to install all `devDependencies`
  * This will download all of hte modules listed in the `devDependencies` (and `dependencies`) objects and put them in a `/node_modules` folder
