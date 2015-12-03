@@ -28,8 +28,8 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 * Use semicolons: do not rely on automatic semicolon insertion
 * Use line spaces and indentation to maintain code readability
 * Quotes
- * Prefer single quotes rather than double quotes
- * Be consistent in the use of single or double quotes within the same file, e.g. when dealing with external scripts/plugin files
+ * Use single quotes rather than double quotes
+ * Exception: unless escaping single quotes is necessary within a string
 
 ## Linting
 
