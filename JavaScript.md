@@ -59,13 +59,10 @@ Define all variables at the top of a function.
 * Use comments to separate variables into groups and describe the purpose if necessary
 * Allows for easy scanning of a function's variables, and consistency between functions
 
-Be consistent across a project with use of prefacing variable declarations with the `var` keyword. Either always use `var` on each line, or state it once and separate all following declarations with a comma:
+Always use `var` on each line. This helps to avoid errors with reformatting when adding/removing variables:
 ```
 var myVar1 = '1';
 var myVar2 = '2';
-
-var myVar1 = '1',
-    myVar2 = '2'; 
 ```
 
 ### Conditional Logic
