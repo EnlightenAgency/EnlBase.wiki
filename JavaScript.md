@@ -59,7 +59,10 @@ Define all variables at the top of a function.
 * Use comments to separate variables into groups and describe the purpose if necessary
 * Allows for easy scanning of a function's variables, and consistency between functions
 
-Always use `var` on each line. This helps to avoid errors with reformatting when adding/removing variables:
+When declaring multiple variables, always use keyword `var` for each variable. 
+
+* **Why?** This is cleaner than multiple variable declarations and helps to avoid syntax errors when adding/removing variables.
+
 ```
 var myVar1 = '1';
 var myVar2 = '2';
