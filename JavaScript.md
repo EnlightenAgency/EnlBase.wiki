@@ -161,14 +161,6 @@ app.moduleA = (function() {
     var _privateVar;
     var publicVar;
 
-    return {
-        // expose the elements that should be publicly accessible for the module,
-        // aka, the module's API
-        init: init, 
-        publicVar: publicVar,
-        foo: foo
-    };
-
     function init() {
        // if the module needs initialization, use an init function 
        // so the entry point for modules is consistent
@@ -178,8 +170,13 @@ app.moduleA = (function() {
     function foo() {}
     function _bar() {}
 
-    // if the module can be self-instantiated anytime it is loaded, call init before returning the module
-    init();
+    return {
+        // expose the elements that should be publicly accessible for the module,
+        // aka, the module's API
+        init: init, 
+        publicVar: publicVar,
+        foo: foo
+    };
 })();
 ```
 To use exposed methods (i.e. in a different module):
