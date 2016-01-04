@@ -260,5 +260,6 @@ See [reStart Angular](https://github.com/EnlightenAgency/restart-angular) by [Ki
 
 For style and standards questions for Angular, see the John Papa Styleguide, endorsed by the Angular team:
  * https://github.com/johnpapa/angular-styleguide
+
 Additional Angular resources:
  * https://github.com/mgechev/angularjs-style-guide 
