@@ -257,3 +257,8 @@ console.log(_bar); // 'undefined', _bar is out of scope
 We have internal expertise and preferences for [AngularJS](http://www.angularjs.org), making it our recommended JavaScript framework when one is required.
 
 See [reStart Angular](https://github.com/EnlightenAgency/restart-angular) by [Kim Maida](https://github.com/kmaida) for a sample starter project using best practices.
+
+For style and standards questions for Angular, see the John Papa Styleguide, endorsed by the Angular team:
+ * https://github.com/johnpapa/angular-styleguide
+Additional Angular resources:
+ * https://github.com/mgechev/angularjs-style-guide 
