@@ -19,10 +19,10 @@ Recommend using a Gulp task that passes a collection of paths containing SVGs to
   * _Optional_: `npm install imagemin-svgo`
 3. Setup the Gulpfile tasks
 
-    // SVGs
-    var svgo = require('imagemin-svgo');
-    var svgSprite = require('gulp-svg-sprite');
-    // ...
+        // SVGs
+        var svgo = require('imagemin-svgo');
+        var svgSprite = require('gulp-svg-sprite');
+        // ...
 
     // Image Minification and compression
     function compressImages() {
