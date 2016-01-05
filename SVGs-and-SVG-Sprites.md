@@ -10,7 +10,7 @@ It is our recommendation to use SVGs for vector-based images and icons. Advantag
 
 It is important that SVGs from Design follow some basic best practices to avoid bloat and display issues:
 
-* Do not set a color to paths unless creating an icon with specific colors
+* Do not set a color to paths unless creating an SVG element with specific colors
   * That allows the developer to assign any color (or black by default) required by the design
 * Remove paths that go behind other paths to reduce complexity (and therefore size)
 * Reduce use of stroke where possible, and prefer paths; If a stroke is used, like paths it should not have an explicit color set unless that is the only color it will be
