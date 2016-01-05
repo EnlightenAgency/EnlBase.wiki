@@ -36,3 +36,4 @@
 
 ### Setup Documentation
 * [Gulp Setup](https://github.com/EnlightenAgency/EnlBase/wiki/Gulp-Setup)
+* [SVG Resources & Setup](https://github.com/EnlightenAgency/EnlBase/wiki/SVGs-and-SVG-Sprites)
