@@ -1,6 +1,8 @@
 ## SVGs
 
-It is our recommendation to use SVGs for vector-based images and icons. Advantages include:
+It is our recommendation to use SVGs for vector-based images and icons. 
+
+Advantages include:
 
 * Resolution Independence
 * Uses an XML-compatible format to define its rendering shapes
@@ -19,7 +21,7 @@ It is important that SVGs from Design follow some basic best practices to avoid 
 
 ## SVG Spriting
 
-Recommend using a Gulp task that passes a collection of paths containing SVGs to `gulp-svg-sprite` and outputs a single SVG sprite consisting of all of the SVGs in the paths passed in. _Optional_: Use `imagemin-svgo` to minify SVGs, removing unnecessary information.
+SVG sprites combine a collection of SVGs into a single file, similar to other image spriting techniques. A Gulp task can be used to take a collection of paths containing SVGs and pass them to `gulp-svg-sprite`. That will output a single SVG sprite consisting of all of the SVGs in the paths passed in. _Optional_: Use `imagemin-svgo` to minify SVGs prior to combining them, removing unnecessary information and reducing the overall size of the SVG sprite.
 
 ## Setting up a project
 
