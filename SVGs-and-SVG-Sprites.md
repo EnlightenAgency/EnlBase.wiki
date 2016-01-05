@@ -31,29 +31,11 @@ _Optional_: Use `imagemin-svgo` to minify SVGs prior to combining them, removing
   * i.e. `images/svg`
 2. Add the required `npm` module to the project:
   * `npm install gulp-svg-sprite`
-  * _Optional_: `npm install imagemin-svgo`
-3. Setup the Gulpfile tasks
+3. Setup the Gulpfile tasks *(TODO: update paths for source and destination)*
 
         // SVGs
-        var svgo = require('imagemin-svgo');
         var svgSprite = require('gulp-svg-sprite');
         // ...
-        
-        // Image Minification and compression
-        function compressImages() {
-            var svgoOpts = [
-                {removeViewBox: false}
-            ];
-            return gulp.src(svgPath)
-                .pipe(imagemin({
-                    progressive: true,
-                    svgoPlugins: svgoOpts,
-                    use: [
-                        svgo()
-                    ]
-                })).on('error', errorHandler)
-                .pipe(gulp.dest(destPath));
-        }
         
         // Turn SVG files into SVG Sprite
         function spriteSVGs() {
@@ -82,7 +64,6 @@ _Optional_: Use `imagemin-svgo` to minify SVGs prior to combining them, removing
         }
         // ...
         
-        gulp.task('compressImages', compressImages);
         gulp.task('spriteSVGs', spriteSVGs);
 
 4. Add [`svg4everybody.js`](https://github.com/EnlightenAgency/EnlBase/blob/master/src/js/vendors/svg4everybody.js) for sprite support in Internet Explorer (even IE11, unfortunately).
