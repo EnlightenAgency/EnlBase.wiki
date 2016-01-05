@@ -14,7 +14,7 @@ It is important that SVGs from Design follow some basic best practices to avoid 
   * That allows the developer to assign any color (or black by default) required by the design
 * Remove paths that go behind other paths to reduce complexity (and therefore size)
 * Reduce use of stroke where possible, and prefer paths; If a stroke is used, like paths it should not have an explicit color set unless that is the only color it will be
-  * That will allow the developer to assign any color (or black by default) required by the design
+  * That allows the developer to assign any color (or black by default) required by the design
 * To output SVGs from Illustrator, select "Save As" and use the profile SVG 1.1 in the SVG Options dialog
 
 ## SVG Spriting
