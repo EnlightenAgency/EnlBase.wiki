@@ -23,51 +23,51 @@ Recommend using a Gulp task that passes a collection of paths containing SVGs to
         var svgo = require('imagemin-svgo');
         var svgSprite = require('gulp-svg-sprite');
         // ...
-
-    // Image Minification and compression
-    function compressImages() {
-        var svgoOpts = [
-            {removeViewBox: false}
-        ];
-        return gulp.src(svgPath)
-            .pipe(imagemin({
-                progressive: true,
-                svgoPlugins: svgoOpts,
-                use: [
-                    svgo()
-                ]
-            })).on('error', errorHandler)
-            .pipe(gulp.dest(destPath));
-    }
-
-    // Turn SVG files into SVG Sprite
-    function spriteSVGs() {
-        var svgSpriteConfig = {
-                mode: {
-                    css: false,
-                    symbol: {
-                        dest: imageDestPath
-                    }
-                },
-                shape: {
-                    dimension: {
-                        precision: -1,
-                    },
-                    transform: [
-                        {
-                            svgo: {removeViewBox: false}
-                        }
+        
+        // Image Minification and compression
+        function compressImages() {
+            var svgoOpts = [
+                {removeViewBox: false}
+            ];
+            return gulp.src(svgPath)
+                .pipe(imagemin({
+                    progressive: true,
+                    svgoPlugins: svgoOpts,
+                    use: [
+                        svgo()
                     ]
-                }
-            };
+                })).on('error', errorHandler)
+                .pipe(gulp.dest(destPath));
+        }
+        
+        // Turn SVG files into SVG Sprite
+        function spriteSVGs() {
+            var svgSpriteConfig = {
+                    mode: {
+                        css: false,
+                        symbol: {
+                            dest: imageDestPath
+                        }
+                    },
+                    shape: {
+                        dimension: {
+                            precision: -1,
+                        },
+                        transform: [
+                            {
+                                svgo: {removeViewBox: false}
+                            }
+                        ]
+                    }
+                };
 
-        return gulp.src(svgPath)
-            .pipe(svgSprite(svgSpriteConfig)).on('error', errorHandler)
-            .pipe(gulp.dest('.'));
-    }
-    // ...
-
-    gulp.task('compressImages', compressImages);
-    gulp.task('spriteSVGs', spriteSVGs);
+            return gulp.src(svgPath)
+                .pipe(svgSprite(svgSpriteConfig)).on('error', errorHandler)
+                .pipe(gulp.dest('.'));
+        }
+        // ...
+        
+        gulp.task('compressImages', compressImages);
+        gulp.task('spriteSVGs', spriteSVGs);
 
 4. Add `[svg4everybody.js](https://github.com/EnlightenAgency/EnlBase/blob/master/src/js/vendors/svg4everybody.js)` for sprite support in Internet Explorer (even IE11, unfortunately).
