@@ -64,4 +64,4 @@ SVG sprites combine a collection of SVGs into a single file, similar to other im
         
         gulp.task('spriteSVGs', spriteSVGs);
 
-4. Add [`svg4everybody.js`](https://github.com/EnlightenAgency/EnlBase/blob/master/src/js/vendors/svg4everybody.js) for sprite support in Internet Explorer (even IE11, unfortunately).
+4. Add [`svg4everybody.js`](https://github.com/jonathantneal/svg4everybody/blob/master/dist/svg4everybody.js) for sprite support in Internet Explorer (even IE11, unfortunately).
