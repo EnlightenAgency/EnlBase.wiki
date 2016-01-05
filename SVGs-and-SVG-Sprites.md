@@ -6,6 +6,17 @@ It is our recommendation to use SVGs for vector-based images and icons. Advantag
 * Uses an XML-compatible format to define its rendering shapes
 * Reduce Unnecessary HTTP Requests (via SVG Spriting)
 
+## Design Considerations
+
+It is important that SVGs from Design follow some basic best practices to avoid bloat and display issues:
+
+* Do not set a color to paths unless creating an icon with specific colors
+  *That allows the developer to assign any color (or black by default) required by the design
+* Remove paths that go behind other paths to reduce complexity (and therefore size)
+* Reduce use of stroke where possible, and prefer paths; If a stroke is used, like paths it should not have an explicit color set unless that is the only color it will be
+  * That will allow the developer to assign any color (or black by default) required by the design
+* To output SVGs from Illustrator, select "Save As" and use the profile SVG 1.1 in the SVG Options dialog
+
 ## SVG Spriting
 
 Recommend using a Gulp task that passes a collection of paths containing SVGs to `gulp-svg-sprite` and outputs a single SVG sprite consisting of all of the SVGs in the paths passed in. _Optional_: Use `imagemin-svgo` to minify SVGs, removing unnecessary information.
