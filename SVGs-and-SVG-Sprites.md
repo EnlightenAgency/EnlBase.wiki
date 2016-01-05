@@ -1,0 +1,75 @@
+#SVGs and SVG Spriting
+
+## SVGs
+
+It is our recommendation to use SVGs for vector-based images and icons. Advantages include:
+
+* Resolution Independence
+* Uses an XML-compatible format to define its rendering shapes
+* Reduce Unnecessary HTTP Requests (via SVG Spriting)
+
+## SVG Spriting
+
+Recommend using a Gulp task that passes a collection of paths containing SVGs to `gulp-svg-sprite` and outputs a single SVG sprite consisting of all of the SVGs in the paths passed in. _Optional_: Use `imagemin-svgo` to minify SVGs, removing unnecessary information.
+
+## Setting up a project
+
+1. Create a folder for SVG source files
+  * i.e. `images/svg`
+2. Add the required `npm` module to the project:
+  * `npm install gulp-svg-sprite`
+  * _Optional_: `npm install imagemin-svgo`
+3. Setup the Gulpfile tasks
+
+    // SVGs
+    var svgo = require('imagemin-svgo');
+    var svgSprite = require('gulp-svg-sprite');
+    // ...
+
+    // Image Minification and compression
+    function compressImages() {
+        var svgoOpts = [
+            {removeViewBox: false}
+        ];
+        return gulp.src(svgPath)
+            .pipe(imagemin({
+                progressive: true,
+                svgoPlugins: svgoOpts,
+                use: [
+                    svgo()
+                ]
+            })).on('error', errorHandler)
+            .pipe(gulp.dest(destPath));
+    }
+
+    // Turn SVG files into SVG Sprite
+    function spriteSVGs() {
+        var svgSpriteConfig = {
+                mode: {
+                    css: false,
+                    symbol: {
+                        dest: imageDestPath
+                    }
+                },
+                shape: {
+                    dimension: {
+                        precision: -1,
+                    },
+                    transform: [
+                        {
+                            svgo: {removeViewBox: false}
+                        }
+                    ]
+                }
+            };
+
+        return gulp.src(svgPath)
+            .pipe(svgSprite(svgSpriteConfig)).on('error', errorHandler)
+            .pipe(gulp.dest('.'));
+    }
+    // ...
+
+    gulp.task('compressImages', compressImages);
+    gulp.task('spriteSVGs', spriteSVGs);
+
+4. Add `[svg4everybody.js](https://github.com/EnlightenAgency/EnlBase/blob/master/src/js/vendors/svg4everybody.js)` for sprite support in Internet Explorer (even IE11, unfortunately).
