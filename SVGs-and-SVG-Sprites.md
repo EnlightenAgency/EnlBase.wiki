@@ -70,4 +70,4 @@ Recommend using a Gulp task that passes a collection of paths containing SVGs to
         gulp.task('compressImages', compressImages);
         gulp.task('spriteSVGs', spriteSVGs);
 
-4. Add `[svg4everybody.js](https://github.com/EnlightenAgency/EnlBase/blob/master/src/js/vendors/svg4everybody.js)` for sprite support in Internet Explorer (even IE11, unfortunately).
+4. Add [`svg4everybody.js`](https://github.com/EnlightenAgency/EnlBase/blob/master/src/js/vendors/svg4everybody.js) for sprite support in Internet Explorer (even IE11, unfortunately).
