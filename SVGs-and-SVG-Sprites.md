@@ -1,5 +1,3 @@
-#SVGs and SVG Spriting
-
 ## SVGs
 
 It is our recommendation to use SVGs for vector-based images and icons. Advantages include:
