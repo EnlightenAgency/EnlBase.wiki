@@ -19,6 +19,19 @@ It is important that SVGs from Design follow some basic best practices to avoid 
   * That allows the developer to assign any color (or black by default) required by the design
 * To output SVGs from Illustrator, select "Save As" and use the profile SVG 1.1 in the SVG Options dialog
 
+## SVG Automated Exporting
+
+Here is a nice write up on using an automated Illustrator script to export Layers as SVG. This can save a ton of time. [How to Export Multiple Layers to SVG](http://blog.iconfinder.com/how-to-export-multiple-layers-to-svg-files-in-adobe-illustrator/)
+
+Essentially here are the steps
+
+1. Make sure all your icons are are in separate layers, and place them in root in the layers panel (see screenshot). An icon can have multiple sublayers, that won’t affect the export.
+2. Download the newest version of the script from Github. [Download Script Here](https://gist.github.com/TomByrne/7816376/download)
+3. Now place the script in your Illustrator Scripts folder:
+4. To export your icons, go to the menu: File > Scripts > MultiExporter
+5. A modal will open and present you with a lot of options for stuff like prefixing and format. Remember to select SVG as your format. _Also remember that the default filenames will be the name of your layer. So name your layers before exporting._
+6. Sit back and drink your coffee
+
 ## SVG Spriting
 
 SVG sprites combine a collection of SVGs into a single file, similar to other image spriting techniques. A Gulp task can be used to take a collection of paths containing SVGs and pass them to `gulp-svg-sprite`. That will output a single SVG sprite consisting of all of the SVGs in the paths passed in. 
