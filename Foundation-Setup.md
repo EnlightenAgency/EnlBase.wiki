@@ -20,7 +20,7 @@ Use `npm` to get a copy of the latest version of Foundation locally. Must have N
 ### Include the JS *(optional)*
 1. Create a `foundation` folder in the `js/vendors` folder
 2. Copy all of the individual Foundation JavaScript files from `node_modules/foundation-sites/js` to `js/vendors/foundation`
-3. If using Gulp to build, update the 'vendor' path array in the Gulpfile to include the specific Foundation JavaScript files required. Note: Each module contains a comments with it's requirements, ensure all requirements are included before each module. Example:
+3. In the Gulpfile, add or update the 'vendor' path array to include the specific Foundation JavaScript files required. Note: Each module contains a comments with it's requirements, ensure all requirements are included before each module. Example:
 
         var siteScripts = {
             'vendor': [
