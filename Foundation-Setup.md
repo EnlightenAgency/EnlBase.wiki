@@ -33,6 +33,6 @@ Use `npm` to get a copy of the latest version of Foundation locally. Must have N
                 paths.scripts.src + 'vendors/foundation/foundation.accordion.js',
                 paths.scripts.src + 'vendors/foundation/foundation.dropdown.js',
                 paths.scripts.src + 'vendors/foundation/foundation.interchange.js',
-                paths.scripts.src + 'vendors/foundation/foundation.tab.js'
+                paths.scripts.src + 'vendors/foundation/foundation.tabs.js'
             ]
         }
