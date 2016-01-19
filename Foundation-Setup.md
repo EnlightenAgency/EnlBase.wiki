@@ -1,10 +1,10 @@
+The purpose of this guide is to describe how to download the latest version of Foundation and integrate it with the ENLBase project. Adjust pathing as necessary for other projects.
+
 ## Installing Foundation
 
-Use `npm` to get a copy of the latest version of Foundation locally. Must have Node + npm installed, and be in your project directory which has a `package.json` file created.
+Use `npm` to get a copy of the latest version of Foundation locally. Must have Node + npm installed, and be in your project directory which has a `package.json` file created. 
 
     npm install foundation-sites
-
-Go into the `node_modules/foundation-sites/` folder that was created.
 
 ### Include the SCSS
 1. Create a `foundation` folder in the `css/scss/vendors` folder
