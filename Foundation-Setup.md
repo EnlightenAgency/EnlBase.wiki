@@ -2,7 +2,7 @@
 
 Use `npm` to get a copy of the latest version of Foundation locally. Must have Node + npm installed, and be in your project directory which has a `package.json` file created.
 
-        npm install foundation-sites
+    npm install foundation-sites
 
 Go into the `node_modules/foundation-sites/` folder that was created.
 
