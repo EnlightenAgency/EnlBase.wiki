@@ -4,14 +4,14 @@ The purpose of this guide is to describe how to download the latest version of F
 
 Use `npm` to get a copy of the latest version of Foundation locally. Must have Node + npm installed, and be in your project directory which has a `package.json` file created. 
 
-1. Execute `npm install foundation-sites` to download all of the Foundation Sites files. `npm` will create a `foundation-sites` folder in the `node_modules` folder in the root of your project.
+1. Execute **`npm install foundation-sites`** to download all of the Foundation Sites files. `npm` will create a `foundation-sites` folder in the `node_modules` folder in the root of your project.
 
 ### Include the SCSS
 1. Create a `foundation` folder in the `css/scss/vendors` folder
 2. Copy the SCSS folder from `node_modules/foundation-sites` to the `css/scss/vendors/foundation` folder
 3. Copy the either `foundation.scss` or foundation-flex.scss` from `node_modules/foundation-sites/assets` to the `css/scss/vendors/foundation` folder, depending on which version of the grid is desired, and rename to `_foundation-base.scss`
 4. Edit `_foundation-base.scss` to include the settings file before Foundation is included - `@import './scss/settings/settings';`
-5. Create (if it doesn't exist) or edit a `_vendors.scss` file in the `css/scss/vendors` folder, and add a reference to `foundation-base`
+5. Edit (or create if it doesn't exist) the `_vendors.scss` file in the `css/scss/vendors` folder, and add a reference to `foundation-base`
 
         // Foundation
         @import './foundation/foundation-base';
@@ -19,18 +19,20 @@ Use `npm` to get a copy of the latest version of Foundation locally. Must have N
 
 ### Include the JS *(optional)*
 1. Create a `foundation` folder in the `js/vendors` folder
-2. Copy all of the individual foundation JavaScript files from `node_modules/foundation-sites/js` to `js/vendors/foundation`
-3. If using Gulp to build, update the 'vendor' path array in the Gulpfile to include the specific Foundation JavaScript files required. Example:
+2. Copy all of the individual Foundation JavaScript files from `node_modules/foundation-sites/js` to `js/vendors/foundation`
+3. If using Gulp to build, update the 'vendor' path array in the Gulpfile to include the specific Foundation JavaScript files required. Note: Each module contains a comments with it's requirements, ensure all requirements are included before each module. Example:
 
         var siteScripts = {
             'vendor': [
-                paths.scripts.src + 'vendors/jquery-2.1.
                 paths.scripts.src + 'vendors/foundation/foundation.js',
+                paths.scripts.src + 'vendors/foundation/foundation.util.box',
+                paths.scripts.src + 'vendors/foundation/foundation.util.keyboard',
+                paths.scripts.src + 'vendors/foundation/foundation.util.mediaQuery',
+                paths.scripts.src + 'vendors/foundation/foundation.util.motion',
+                paths.scripts.src + 'vendors/foundation/foundation.util.timerAndImageLoader',
                 paths.scripts.src + 'vendors/foundation/foundation.accordion.js',
                 paths.scripts.src + 'vendors/foundation/foundation.dropdown.js',
                 paths.scripts.src + 'vendors/foundation/foundation.interchange.js',
-                paths.scripts.src + 'vendors/foundation/foundation.tab.js',
-                paths.scripts.src + 'vendors/foundation/foundation.slider.js',
-                paths.scripts.src + 'vendors/foundation/foundation.tooltip.js'
+                paths.scripts.src + 'vendors/foundation/foundation.tab.js'
             ]
         }
