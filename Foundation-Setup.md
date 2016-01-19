@@ -12,6 +12,7 @@ Go into the `node_modules/foundation-sites/` folder that was created.
 3. Copy the either `foundation.scss` or foundation-flex.scss` from `node_modules/foundation-sites/assets` to the `css/scss/vendors/foundation` folder, depending on which version of the grid is desired, and rename to `_foundation-base.scss`
 4. Edit `_foundation-base.scss` to include the settings file before Foundation is included - `@import './scss/settings/settings';`
 5. Create (if it doesn't exist) or edit a `_vendors.scss` file in the `css/scss/vendors` folder, and add a reference to `foundation-base`
+
     // Foundation 
     @import './foundation/foundation-base';
     @include foundation-everything($flex: true);
@@ -20,6 +21,7 @@ Go into the `node_modules/foundation-sites/` folder that was created.
 1. Create a `foundation` folder in the `js/vendors` folder
 2. Copy all of the individual foundation JavaScript files from `node_modules/foundation-sites/js` to `js/vendors/foundation`
 3. If using Gulp to build, update the 'vendor' path array in the Gulpfile to include the specific Foundation JavaScript files required. Example:
+
     var siteScripts = {
         'vendor': [
             paths.scripts.src + 'vendors/jquery-2.1.
