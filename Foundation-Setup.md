@@ -20,16 +20,16 @@ Use `npm` to get a copy of the latest version of Foundation locally. Must have N
 ### Include the JS *(optional)*
 1. Create a `foundation` folder in the `js/vendors` folder
 2. Copy all of the individual Foundation JavaScript files from `node_modules/foundation-sites/js` to `js/vendors/foundation`
-3. In the Gulpfile, add or update the 'vendor' path array to include the specific Foundation JavaScript files required. Note: Each module contains a comments with it's requirements, ensure all requirements are included before each module. Example:
+3. In the Gulpfile, add or update the 'vendor' path array to include the specific Foundation JavaScript files required. Update the Gulp task to ensure the vendor JavaScript file includes the requested Foundation files. Note: Each module contains a comments with it's requirements, ensure all requirements are included before each module. Example:
 
         var siteScripts = {
             'vendor': [
-                paths.scripts.src + 'vendors/foundation/foundation.js',
-                paths.scripts.src + 'vendors/foundation/foundation.util.box',
-                paths.scripts.src + 'vendors/foundation/foundation.util.keyboard',
-                paths.scripts.src + 'vendors/foundation/foundation.util.mediaQuery',
-                paths.scripts.src + 'vendors/foundation/foundation.util.motion',
-                paths.scripts.src + 'vendors/foundation/foundation.util.timerAndImageLoader',
+                paths.scripts.src + 'vendors/foundation/foundation.core.js',
+                paths.scripts.src + 'vendors/foundation/foundation.util.box',  // dropdown
+                paths.scripts.src + 'vendors/foundation/foundation.util.keyboard',  // accordion, dropdown, tabs
+                paths.scripts.src + 'vendors/foundation/foundation.util.mediaQuery', // interchange
+                paths.scripts.src + 'vendors/foundation/foundation.util.motion', // accordion, 
+                paths.scripts.src + 'vendors/foundation/foundation.util.timerAndImageLoader', // interchange, tabs
                 paths.scripts.src + 'vendors/foundation/foundation.accordion.js',
                 paths.scripts.src + 'vendors/foundation/foundation.dropdown.js',
                 paths.scripts.src + 'vendors/foundation/foundation.interchange.js',
