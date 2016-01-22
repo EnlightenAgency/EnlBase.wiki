@@ -11,7 +11,8 @@ Use `npm` to get a copy of the latest version of Foundation locally. Must have N
 2. Copy the SCSS folder from `node_modules/foundation-sites` to the `css/scss/vendors/foundation` folder
 3. Copy the either `foundation.scss` or foundation-flex.scss` from `node_modules/foundation-sites/assets` to the `css/scss/vendors/foundation` folder, depending on which version of the grid is desired, and rename to `_foundation-base.scss`
 4. Edit `_foundation-base.scss` to include the settings file before Foundation is included - `@import './scss/settings/settings';`
-5. Edit (or create if it doesn't exist) the `_vendors.scss` file in the `css/scss/vendors` folder, and add a reference to `foundation-base`
+5. Edit `./scss/settings/_settings.scss` to fix the pathing for the line `@import 'utils\utils'` to be `@import '..\utils\utils'`
+6. Edit (or create if it doesn't exist) the `_vendors.scss` file in the `css/scss/vendors` folder, and add a reference to `foundation-base`
 
         // Foundation
         @import './foundation/foundation-base';
