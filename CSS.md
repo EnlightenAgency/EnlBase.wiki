@@ -7,16 +7,16 @@ We have selected [Sass](http://sass-lang.com/) as our preprocessor of choice, sp
 ...
  |-- css
       |-- fonts
-      |-- sass
+      |-- scss
             |-- base
             |-- partials
             |-- pages
-            |-- ui_components
+            |-- modules
             |-- vendors
 ...
 ```
 * **fonts/** - any font files being served from the local server
-* **sass/** - root level: would only include non-underscored Sass files that output compiled CSS files
+* **scss/** - root level: would only include non-underscored Sass files that output compiled CSS files
  * **base/** - global, icons, reset/normalize, separate files for things like:
     * _buttons
     * _layout helpers
@@ -29,7 +29,7 @@ We have selected [Sass](http://sass-lang.com/) as our preprocessor of choice, sp
     * _media query variables (if applicable)
     * _vendor variable overrides (if applicable)
  * **pages/** - style for individual templates
- * **ui_components/** - modular pieces of CSS, ie:
+ * **modules/** - modular pieces of CSS, ie:
     * _header
     * _footer
     * _login panel
@@ -121,8 +121,8 @@ Use class names instead (wherever possible).
 * Only use module-specific names if the style will not be reused elsewhere
 * Use specificity to override specific styles rather than creating a new class when elements already exist in the base/global styles
  * Don't create new style definitions (`.containerBtn`) that duplicate pre-existing styles (`.btn`)
- * **Avoid:** `.moduleName-header { }`
- * **Use:** `.moduleName .header { }`
+ * **Avoid:** `.moduleName .header { }`
+ * **Use:** `.moduleName-header { }`
 * Try to keep specificity to two levels. If there is a need to target deeper/nested elements, use the module name and a class for that element, skipping any elements in between to keep specificity to a minimum, e.g. 
 `.moduleName .headerIcon` for:
 ```
