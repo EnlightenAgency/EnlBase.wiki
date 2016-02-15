@@ -8,11 +8,11 @@ This is the recommended file structure for new projects:
 src
  |-- css
       |-- fonts
-      |-- sass
+      |-- scss
             |-- base
             |-- partials
             |-- pages
-            |-- ui_components
+            |-- modules
             |-- vendors
  |-- images
  |-- js
