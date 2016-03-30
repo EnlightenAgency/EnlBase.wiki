@@ -5,6 +5,7 @@ The purpose of this guide is to describe how to download the latest version of F
 Use `npm` to get a copy of the latest version of Foundation locally. Must have Node + npm installed, and be in your project directory which has a `package.json` file created. 
 
 1. Execute **`npm install foundation-sites`** to download all of the Foundation Sites files. `npm` will create a `foundation-sites` folder in the `node_modules` folder in the root of your project.
+    * If you use a version newer than 6.1, you will need to add support to transpile ES6 JavaScript to ES5. To pull the last version before transpilation was necessary, do `npm install foundation-sites@6.1` 
 
 ### Include the SCSS
 1. Create a `foundation` folder in the `css/scss/vendors` folder
