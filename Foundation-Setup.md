@@ -26,11 +26,11 @@ Use `npm` to get a copy of the latest version of Foundation locally. Must have N
         var siteScripts = {
             'vendor': [
                 paths.scripts.src + 'vendors/foundation/foundation.core.js',
-                paths.scripts.src + 'vendors/foundation/foundation.util.box',  // dropdown
-                paths.scripts.src + 'vendors/foundation/foundation.util.keyboard',  // accordion, dropdown, tabs
-                paths.scripts.src + 'vendors/foundation/foundation.util.mediaQuery', // interchange
-                paths.scripts.src + 'vendors/foundation/foundation.util.motion', // accordion, 
-                paths.scripts.src + 'vendors/foundation/foundation.util.timerAndImageLoader', // interchange, tabs
+                paths.scripts.src + 'vendors/foundation/foundation.util.box.js',  // dropdown
+                paths.scripts.src + 'vendors/foundation/foundation.util.keyboard.js',  // accordion, dropdown, tabs
+                paths.scripts.src + 'vendors/foundation/foundation.util.mediaQuery.js', // interchange
+                paths.scripts.src + 'vendors/foundation/foundation.util.motion.js', // accordion, 
+                paths.scripts.src + 'vendors/foundation/foundation.util.timerAndImageLoader.js', // interchange, tabs
                 paths.scripts.src + 'vendors/foundation/foundation.accordion.js',
                 paths.scripts.src + 'vendors/foundation/foundation.dropdown.js',
                 paths.scripts.src + 'vendors/foundation/foundation.interchange.js',
