@@ -60,3 +60,7 @@ These are the standard/preferred front-end tools that we use.
 * [Visual Studio](https://www.visualstudio.com/)
 
 *See supervisor for licensing information.*
+
+### Current Browser Support Matrix
+
+*See https://docs.google.com/spreadsheets/d/1b_UmczJ5iohKgREr0UbEZTwKuvGFkfBQYKorqOBcfH8/edit
