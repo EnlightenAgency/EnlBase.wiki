@@ -63,4 +63,4 @@ These are the standard/preferred front-end tools that we use.
 
 ### Current Browser Support Matrix
 
-*Maintained in [this Google Sheet](https://docs.google.com/spreadsheets/d/1b_UmczJ5iohKgREr0UbEZTwKuvGFkfBQYKorqOBcfH8/)
+* Maintained in [this Google Sheet](https://docs.google.com/spreadsheets/d/1b_UmczJ5iohKgREr0UbEZTwKuvGFkfBQYKorqOBcfH8/)
