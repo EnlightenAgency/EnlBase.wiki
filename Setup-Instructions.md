@@ -2,3 +2,4 @@
 * [BitBucket Repo Management](https://github.com/EnlightenAgency/EnlBase/wiki/BitBucket-Repo-Management-Guidelines)
 * [SVG Resources and Setup](https://github.com/EnlightenAgency/EnlBase/wiki/SVGs-and-SVG-Sprites)
 * [Foundation Setup](https://github.com/EnlightenAgency/EnlBase/wiki/Foundation-Setup)
+* [NVM Setup](https://docs.google.com/a/enlighten.com/document/d/18wNwBhV4RMZ8Vionj3PVZ6i62LMtVTKqazO7aaJtP6E/edit?usp=sharing)
