@@ -25,6 +25,13 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 
 * Starting bracket always on the same line
  * **Why?** Avoids issues with automatic semicolon insertion
+ * ```
+if (condition) {
+    ...
+} else {
+    ...
+}
+```
 * Use semicolons: do not rely on automatic semicolon insertion
 * Use line spaces and indentation to maintain code readability
 * Quotes
