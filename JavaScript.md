@@ -135,7 +135,7 @@ Use an [IIFE](http://benalman.com/news/2010/11/immediately-invoked-function-expr
 ```
 (function() {
    // variables defined here are not available in the outer scope
-})();
+}());
 ```
 
 ### Revealing Module Pattern
@@ -177,7 +177,7 @@ app.moduleA = (function() {
         publicVar: publicVar,
         foo: foo
     };
-})();
+}());
 ```
 To use exposed methods (i.e. in a different module):
 ```
@@ -212,7 +212,7 @@ var foo = (function() {
     return {
         getBar: getBar
     };
-})();
+}());
 
 foo.getBar(); // returns the value of _bar, which is 'baz'
 console.log(_bar); // 'undefined', _bar is out of scope
