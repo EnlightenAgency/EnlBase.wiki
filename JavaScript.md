@@ -25,7 +25,12 @@ Use tabs (not spaces). Tabsize should be equivalent to `4` spaces.
 
 * Starting bracket always on the same line
  * **Why?** Avoids issues with automatic semicolon insertion
+ * **Note:** see Kernighan and Ritchie style C brace syntax
 ```
+function funcName(param1) {
+   ...
+}
+
 if (condition) {
     ...
 } else {
